@@ -1,0 +1,18 @@
+| Action                                                                | Owner         | Deadline                     |
+| --------------------------------------------------------------------- | ------------- | ---------------------------- |
+| Confirm final quantity: 1,500 for launch + 300 after launch           | You / Helena  | Within 4 days                |
+| Confirm availability of 300 additional globes with supplier           | You / Kofi    | ASAP                         |
+| Confirm transport booking for 1,500 globes                            | Aiko          | Within 4 days                |
+| Deliver matt brass 3D renders                                         | Sofia         | In 3 days                    |
+| Produce 3 matt brass prototypes                                       | Thomas        | In 9 days                    |
+| Review and approve physical prototypes                                | Helena / You  | After prototypes are ready   |
+| Update packaging with the new Bazar Betelgeuse logo                   | Sofia         | Before printing              |
+| Send new brand guidelines to Sofia and confirm packaging requirements | You           | Today                        |
+| Obtain Helena's approval of packaging files before printing           | You / Helena  | Before printing              |
+| Confirm production and delivery schedule for 300 additional lamps     | Thomas / You  | Before client confirmation   |
+| Prepare project status, risks and recommendations                     | You           | Within 3 days, before 9am    |
+| Arrange reassurance call with Helena                                  | You           | Within the next few days     |
+| Receive first 1,500 glass globes                                      | Aiko / Thomas | In 21 days                   |
+| Complete assembly of first 1,500 lamps                                | Thomas        | 14 days after globe delivery |
+| Transport first 1,500 lamps to client warehouses                      | Aiko          | 3 days after assembly        |
+| Deliver additional 300 lamps separately                               | Thomas / Aiko | One week after launch        |
